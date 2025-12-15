@@ -23,7 +23,6 @@ public class JobOpenings {
         safeClick(driver, careerLink);
     }
 
-    // ✅ Correct method to get CV text
     public String getCvText() {
         return safeGetText(driver, cvText);
     }
